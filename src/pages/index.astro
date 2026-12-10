@@ -1,41 +1,100 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import portrait from '../assets/portrait.jpg';
 ---
 <Base>
-  <h1>Agile Team Coach.<br />I help teams deliver – across borders.</h1>
-  <p class="lead">
-    German-born coach for product teams. I connect teams with their stakeholders,
-    remove what slows them down and build the trust that makes self-organisation work.
-    <span class="todo">TODO: sharpen in your own words</span>
-  </p>
+  <section class="hero">
+    <div>
+      <h1>The hardest problems are rarely inside teams – they are between them.</h1>
+      <p class="lead">
+        I'm Tim, an Agile Coach for distributed product teams. For the last seven years I have
+        been making dependencies visible, connecting teams to the stakeholders who depend on them,
+        and evolving frameworks until they fit how the work actually happens.
+      </p>
+    </div>
+    <Image src={portrait} alt="Portrait of Tim Conradi" width={288} height={288} loading="eager" />
+  </section>
 
   <h2>How I work</h2>
   <h3>Teams stay connected to the business</h3>
-  <p>Close ties to stakeholders and the domain, even when the team sits in another country. <span class="todo">TODO: concrete example</span></p>
-  <h3>Frameworks serve the team, not the other way round</h3>
-  <p>Scrum, Kanban, Scrumban, scaled setups. Chosen by what the team needs. <span class="todo">TODO</span></p>
-  <h3>Safety first, then speed</h3>
-  <p>Retros, conflict resolution and workshops that create an environment where people voice opinions and take risks. <span class="todo">TODO</span></p>
-  <h3>Metrics that inform, not police</h3>
-  <p>Flow and delivery metrics as input for decisions and improvement. <span class="todo">TODO</span></p>
+  <p>
+    A team that is far from its stakeholders loses context first and speed second. I keep that
+    line short: regular touchpoints with the domain, shared visual boards across sites and a
+    Product Owner who can say “no” with confidence.
+  </p>
+  <h3>Frameworks are starting points, not endpoints</h3>
+  <p>
+    At BSH we rolled out a Scrum@Scale-based approach across four product families – and then
+    moved to a hybrid Kanban model once the data showed that flow matched the actual work better
+    than sprints did. I'm fluent in Scrum, Kanban and Flight Levels and choose by context, not by doctrine.
+  </p>
+  <h3>Impediments belong on the right level</h3>
+  <p>
+    Some blockers a team can solve on its own; others repeat across teams and need leadership.
+    I built an AI-assisted lessons-learned system in Jira that connects operational impediments
+    with strategic prioritisation, so recurring patterns reach the people who can actually fix them.
+  </p>
+  <h3>Different problems need different decision logic</h3>
+  <p>
+    Using Cynefin, I help teams tell complex work (probe, learn, adapt) from complicated work
+    (analyse, then act) – and stop applying heavy process where it doesn't help.
+  </p>
 
   <h2 id="experience">Experience</h2>
-  <h3>Role – Company <span class="todo">TODO</span></h3>
-  <p class="meta">20XX – today · City</p>
-  <ul class="clean">
-    <li>Outcome, not task. E.g. “Cut lead time from X to Y weeks for two teams.”</li>
-  </ul>
-  <h3>Role – Company <span class="todo">TODO</span></h3>
-  <p class="meta">20XX – 20XX · City</p>
-  <ul class="clean"><li>…</li></ul>
-  <p><a href="#">Download CV (PDF)</a> <span class="todo">TODO</span></p>
+
+  <div class="job">
+    <h3>Agile Coach – BSH Hausgeräte</h3>
+    <p class="meta">2022 – today · Traunreut, Germany · globally distributed teams</p>
+    <ul class="clean">
+      <li>Lead the agile transformation of the “Cooking” product family across multiple sites.</li>
+      <li>Moved early-phase product development from waterfall gates to iterative loops while staying compliant with EU energy-efficiency regulation.</li>
+      <li>Built and facilitate an agile community of practice and cross-departmental improvement workshops.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Scrum Master – BSH Hausgeräte</h3>
+    <p class="meta">2019 – 2022 · Traunreut, Germany</p>
+    <ul class="clean">
+      <li>Scrum Master for two cross-functional software teams (7–9 people each).</li>
+      <li>Designed a Flight-Levels coordination board for UI development across distributed teams.</li>
+      <li>Led the rollout of Slack as the department's collaboration platform for 200+ people.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Product Owner – zauberware technologies</h3>
+    <p class="meta">2018 – 2019 · Prien, Germany</p>
+    <ul class="clean"><li>Owned strategy and roadmap for two consumer mobile apps (iOS/Android).</li></ul>
+  </div>
+
+  <div class="job">
+    <h3>Product Owner – Seibert Media</h3>
+    <p class="meta">2016 – 2018 · Wiesbaden, Germany</p>
+    <ul class="clean"><li>Product owner for three core components of a Confluence-based social intranet; Jobs-to-be-Done prioritisation contributed to 30% growth in active installations.</li></ul>
+  </div>
+
+  <div class="job">
+    <h3>Project Manager – Thesius</h3>
+    <p class="meta">2013 – 2016 · Mainz, Germany</p>
+  </div>
+
+  <p class="meta">Before that: M.Sc. Molecular Biotechnology, RWTH Aachen. Biology taught me the same thing agility does – progress comes from small experiments and honest learning.</p>
 
   <h2>Certifications &amp; tools</h2>
-  <p><span class="todo">TODO: e.g. PSM, Kanban, Jira/Confluence, Miro</span></p>
+  <ul class="clean">
+    <li>Flight Levels 2 – Design &amp; System Architecture</li>
+    <li>Certified Scrum Product Owner (Scrum Alliance)</li>
+    <li>Jobs to be Done – Certified Facilitator</li>
+    <li>Jira &amp; Confluence Administration (Atlassian Certified)</li>
+    <li>Miro, Mural, agile metrics &amp; dashboards</li>
+  </ul>
+  <p>Languages: German (native), English (fluent), French (basic).</p>
 
   <h2 id="contact">Contact</h2>
   <p>
-    <a href="mailto:hello@timconradi.com">hello@timconradi.com</a> <span class="todo">TODO: real address</span> ·
-    <a href="https://www.linkedin.com/">LinkedIn</a> <span class="todo">TODO</span>
+    <a href="mailto:itim.conradi@gmail.com">itim.conradi@gmail.com</a> ·
+    <a href="https://www.linkedin.com/in/tim-conradi">LinkedIn</a>
   </p>
 </Base>
