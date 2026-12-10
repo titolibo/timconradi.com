@@ -41,3 +41,5 @@ dl.facts dt { font-weight: 600; }
 dl.facts dd { margin: 0; }
 header.site { flex-wrap: wrap; gap: .5rem; }
 @media (max-width: 40rem) { nav a { margin: 0 1rem 0 0; } header.site { flex-direction: column; } }
+.hero h1 { font-size: clamp(1.9rem, 4.2vw, 2.4rem); margin-bottom: .75rem; }
+p.tagline { font-size: 1.3rem; font-weight: 600; color: var(--accent); margin: 0 0 1rem; }
