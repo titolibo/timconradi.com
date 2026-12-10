@@ -1,0 +1,30 @@
+---
+import '../styles/global.css';
+const { title = 'Tim Conradi – Agile Team Coach', description = 'Agile Team Coach bridging product teams and stakeholders across countries.' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site">
+        <a class="name" href="/">Tim Conradi</a>
+        <nav>
+          <a href="/#experience">Experience</a>
+          <a href="/colophon">How this site was built</a>
+          <a href="/#contact">Contact</a>
+        </nav>
+      </header>
+      <main><slot /></main>
+      <footer class="site">
+        <a href="/imprint">Imprint</a><a href="/privacy">Privacy</a>
+        <span>© {new Date().getFullYear()} Tim Conradi</span>
+      </footer>
+    </div>
+  </body>
+</html>
